@@ -1,16 +1,54 @@
-# chat_app
+# DialogFlow Chat App
 
-A new Flutter project.
+A Flutter chat application concept built around conversational UI and chatbot-style interaction flows.
+
+## Status
+
+Public portfolio candidate.
+
+## Features
+
+- Chat-focused mobile interface
+- Conversational user flow
+- DialogFlow/chatbot integration-ready structure
+- Clean Flutter project foundation
+
+## Tech Stack
+
+- Flutter
+- Dart
+- DialogFlow concept
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/DialogFlow-Chat-App.git
+cd DialogFlow-Chat-App
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Environment Variables
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Create local configuration only when the project requires external services.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```env
+DIALOGFLOW_PROJECT_ID=
+API_BASE_URL=
+```
+
+Never commit real credentials, API keys, or service-account files.
+
+## Screenshots
+
+Add chat screenshots before pinning this repository.
+
+```md
+![Chat screen](docs/screenshots/chat.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
